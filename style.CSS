@@ -1,0 +1,27 @@
+/*  Estilo para el reloj digital */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  }
+  
+  .reloj {
+    font-family: 'Courier New', monospace;
+    font-size: 80px;
+    color: #fff;
+    text-shadow: 20px #0ff;
+    background: #000;
+    padding: 30px 60px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #0ff;
+
+  }
+  
